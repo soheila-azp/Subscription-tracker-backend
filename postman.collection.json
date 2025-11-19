@@ -1,0 +1,398 @@
+{
+  "info": {
+    "name": "app.js",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+   "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5500"
+    }
+  ],
+  "item": [
+    {
+      "name": "",
+      "item": [
+        {
+          "name": "POST /api/v1/auth/sign-up",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/auth/sign-up",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "auth",
+                "sign-up"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/v1/auth/sign-in",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/auth/sign-in",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "auth",
+                "sign-in"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/v1/auth/sign-out",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/auth/sign-out",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "auth",
+                "sign-out"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/v1/users/",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "users"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/v1/users/:id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/users/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "users",
+                ":id"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/v1/users/",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "users"
+              ]
+            }
+          }
+        },
+        {
+          "name": "PUT /api/v1/users/:id",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/users/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "users",
+                ":id"
+              ]
+            }
+          }
+        },
+        {
+          "name": "PUT /api/v1/users/:id/role",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/users/:id/role",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "users",
+                ":id",
+                "role"
+              ]
+            }
+          }
+        },
+        {
+          "name": "DELETE /api/v1/users/:id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/users/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "users",
+                ":id"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/v1/subscriptions/",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/subscriptions/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "subscriptions"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/v1/subscriptions/:id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/subscriptions/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "subscriptions",
+                ":id"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/v1/subscriptions/",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/subscriptions/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "subscriptions"
+              ]
+            }
+          }
+        },
+        {
+          "name": "PUT /api/v1/subscriptions/:id",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/subscriptions/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "subscriptions",
+                ":id"
+              ]
+            }
+          }
+        },
+        {
+          "name": "DELETE /api/v1/subscriptions/:id",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/subscriptions/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "subscriptions",
+                ":id"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/v1/subscriptions/user/:id",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/subscriptions/user/:id",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "subscriptions",
+                "user",
+                ":id"
+              ]
+            }
+          }
+        },
+        {
+          "name": "PUT /api/v1/subscriptions/:id/cancel",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/subscriptions/:id/cancel",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "subscriptions",
+                ":id",
+                "cancel"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/v1/subscriptions/upcoming-renewals",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/subscriptions/upcoming-renewals",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "subscriptions",
+                "upcoming-renewals"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/v1/workflows/subscription/reminder",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/workflows/subscription/reminder",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "",
+                "api",
+                "v1",
+                "workflows",
+                "subscription",
+                "reminder"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "/",
+      "item": [
+        {
+          "name": "GET /",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": []
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

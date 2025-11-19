@@ -1,0 +1,102 @@
+###
+GET http://localhost:5500/api/v1/users
+###
+POST http://localhost:5500/api/v1/auth/sign-up
+ Content-Type: application/json
+
+{
+  "name": "jim",
+  "email": "snnns@gmaol.com",
+  "password": "123456"
+}
+
+###
+POST http://localhost:5500/api/v1/auth/sign-in
+ Content-Type: application/json
+
+{
+  "email": "snnns@gmaol.com",
+  "password": "12345"
+}
+
+### sign in
+POST  http://localhost:5500/api/v1/auth/sign-in
+ Content-Type: application/json
+
+{
+"email": "snnns@gmaol.com",
+  "password": "123456"
+}
+
+###
+POST http://localhost:5500/api/v1/subscriptions
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NWIwNWZmYjY1Y2RjYTdhMDQ5ZTYiLCJpYXQiOjE3NTM2MzQ4MTcsImV4cCI6MTc1MzcyMTIxN30.CLxwZ8nvU-fngP1xG3jQ7S8JAeZHuLo7omTXHm-IEsI
+Content-Type: application/json
+
+{
+  "name": "Netflix",
+  "price": 15.99,
+  "currency": "USD",
+  "frequency": "monthly",
+  "category": "entertainment",
+  "startDate": "2024-02-01T00:00:00.000Z",
+  "paymentMethod": "Credit Card"
+}
+
+###
+POST http://localhost:5500/api/v1/subscriptions
+Content-Type: application/json
+
+{
+  "name": "Netflix",
+  "price": 15.99,
+  "currency": "USD",
+  "frequency": "monthly",
+  "category": "entertainment",
+  "startDate": "2024-02-01T00:00:00.000Z",
+  "paymentMethod": "Credit Card"
+}
+
+###
+GET  http://localhost:5500/api/v1/subscriptions/user/68775b05ffb65cdca7a049e6
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2ODc3NWIwNWZmYjY1Y2RjYTdhMDQ5ZTYiLCJpYXQiOjE3NTM2MzQ4MTcsImV4cCI6MTc1MzcyMTIxN30.CLxwZ8nvU-fngP1xG3jQ7S8JAeZHuLo7omTXHm-IEsI
+Content-Type: application/json
+
+
+{
+  "name":"sun",
+  "email":"ddf@gmail.com",
+  "password":"123"
+}
+{
+  "success": true,
+  "message": "User created successfully",
+  "data": {
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OGJiY2FjMjc2NTJiODk4NjYzYWI1NTYiLCJpYXQiOjE3NTcxMzc2MDMsImV4cCI6MTc1NzIyNDAwM30.wefC-2cx6eNw3la3hmkJmxQnMA_lNRLfLAL87soENiU",
+    "user": {
+      "name": "sun",
+      "email": "ddf@gmail.com",
+      "password": "$2b$10$XDeRd35GU3QkyNoEWm0wK.hdofwpu7ynb6vaZ726xQKlb4MvG6./i",
+      "roles": [
+        "user"
+      ],
+      "_id": "68bbcac27652b898663ab556",
+      "createdAt": "2025-09-06T05:46:42.828Z",
+      "updatedAt": "2025-09-06T05:46:42.828Z",
+      "__v": 0
+    }
+  }
+}
+
+{
+  "name": "Premium News Plan",
+  "price": 15,
+  "currency": "USD",
+  "frequency": "monthly",
+  "category": "news",
+  "paymentMethod": "credit_card",
+  "status": "active",
+  "startDate": "2025-09-01T00:00:00.000Z",
+ "renewalDate": "2025-09-13T00:00:00.000Z",
+  "user": "68c07a1f7f86d761384b12ba"
+}
